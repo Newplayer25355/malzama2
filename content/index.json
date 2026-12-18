@@ -1,12 +1,83 @@
+
 {
-  "id": "arabic-01",
-  "track": "eng",
-  "subject": "ar",
-  "title": "اللغة العربية",
-  "lesson": "ملزمة اللغة العربية",
-  "desc": "",
-  "pub": true,
-  "date": 1797604119602,
-  "pdf": "content/files/Arabic.pdf",
-  "thumb": ""
+  "v": 1,
+  "tracks": [
+    {
+      "id": "eng",
+      "name": "هندسة وعلوم حاسب",
+      "icon": "cpu",
+      "desc": "",
+      "on": true
+    },
+    {
+      "id": "med",
+      "name": "طب وعلوم حياة",
+      "icon": "heart",
+      "desc": "",
+      "on": true
+    }
+  ],
+  "subs": [
+    {
+      "id": "ar",
+      "name": "اللغة العربية",
+      "icon": "book",
+      "desc": "",
+      "tracks": ["eng", "med"]
+    },
+    {
+      "id": "prog",
+      "name": "البرمجة",
+      "icon": "code",
+      "desc": "",
+      "tracks": ["eng"],
+      "lock": ["eng"]
+    },
+    {
+      "id": "hist",
+      "name": "التاريخ",
+      "icon": "hist",
+      "desc": "",
+      "tracks": ["eng", "med"]
+    },
+    {
+      "id": "en",
+      "name": "اللغة الإنجليزية",
+      "icon": "lang",
+      "desc": "",
+      "tracks": ["eng", "med"]
+    }
+  ],
+  "cfg": {
+    "accent": "#2f6fcb",
+    "h": "ملخصاتك الدراسية، في مكان واحد.",
+    "s": "مرجع مُلخَّص مأخوذ من مصادر الوزارة، ولا يُعتمد عليه كمرجع أساسي.",
+    "foot": "© MALZAMA — جميع الحقوق محفوظة"
+  },
+  "sums": [
+    {
+      "id": "db37bb97-b0d1-4573-aaf7-5714ac836847",
+      "track": "eng",
+      "subject": "prog",
+      "title": "البرمجه",
+      "lesson": "منهج_البرمجه_الترم_الاول_كامل",
+      "desc": "",
+      "pub": true,
+      "date": 1797604119602,
+      "pdf": "content/files/db37bb97-b0d1-4573-aaf7-5714ac836847.pdf",
+      "thumb": ""
+    },
+    {
+      "id": "arabic-01",
+      "track": "eng",
+      "subject": "ar",
+      "title": "اللغة العربية",
+      "lesson": "ملزمة_اللغة_العربية",
+      "desc": "",
+      "pub": true,
+      "date": 1797604119602,
+      "pdf": "content/files/Arabic.pdf",
+      "thumb": ""
+    }
+  ]
 }
